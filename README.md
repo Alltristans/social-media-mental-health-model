@@ -100,7 +100,7 @@ Sistem **tidak teramati** dengan rank matriks observasi = 3 < 5
 
 ## 👥 Tim Peneliti
 
-- **Alridho Tristan Satriawan** - 5002221003@student.its.ac.id
+- **Alridho Tristan Satriawan** 
 - **Dhanar Agastya Rakalangi**
 - **Nicholas Joe Sumantri**
 
